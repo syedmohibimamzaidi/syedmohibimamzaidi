@@ -1,6 +1,6 @@
 # Hey, I'm Mohib
 
-Software Engineering Intern at **Inspire Defence and Security** · Computer Engineering (Software Co-op) at the **University of Alberta**
+Software Engineer Intern at **Inspire Defence and Security** · Computer Engineering (Software Co-op) at the **University of Alberta**
 
 At IDS, I'm building an interactive simulation platform using Unity and C#.
 
