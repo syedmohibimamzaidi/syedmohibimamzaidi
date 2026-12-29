@@ -22,11 +22,11 @@ My focus is on backend systems and AI tooling. I'm especially interested in vali
 
 A single API for OpenAI and Anthropic. It authenticates requests, enforces rate limits, and tracks token usage and estimated cost. It also retries transient errors and can fall back to another provider.
 
-`FastAPI` `Redis` `PostgreSQL` `Docker` · [Live demo](https://llm-gateway-private-demo.onrender.com/)
+`FastAPI` `Redis` `PostgreSQL` `Docker` · [Live demo](https://llm-gateway-private-demo.onrender.com/) (API key required)
 
 ### [SafeRoute AI](https://github.com/syedmohibimamzaidi/saferoute-ai)
 
-A fraud safety assistant for newcomers to Canada. It grounds its responses in 15 fraud patterns drawn from Canadian sources and validates the output against a schema. A 39-test suite covers retrieval, validation, and prompt injection.
+A fraud safety assistant for newcomers to Canada. It grounds its responses in 15 fraud patterns drawn from Canadian sources and validates outputs against a schema. All 39 automated tests passed. A separate manual review covered 36 scenarios, including six prompt-injection attempts that the system resisted.
 
 `React` `Node.js` `Express` `OpenAI` `Zod` · [Live demo](https://saferoute-canada.vercel.app/)
 
