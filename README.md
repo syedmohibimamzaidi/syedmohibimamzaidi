@@ -1,41 +1,37 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b3f6b,100:5a4fcf&height=180&section=header&text=Mohib%20Zaidi&fontSize=52&fontColor=ffffff&fontAlignY=35&animation=fadeIn" />
-  <br>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=8B7CF6&center=true&vCenter=true&width=650&height=45&lines=backend+systems+%26+APIs;AI+tooling+that+ships;still+negotiating+with+Azure" />
+# Hey, I'm Mohib
+
+Software Engineering Intern at **Inspire Defence and Security** · Computer Engineering (Software Co-op) at the **University of Alberta**
+
+At IDS, I'm building an interactive simulation platform using Unity and C#.
+
+My focus is on backend systems and AI tooling. I'm especially interested in validating model outputs, controlling what AI tools can access, and helping organizations integrate AI into their existing workflows.
+
+[LinkedIn](https://www.linkedin.com/in/mohibz/) · [Email](mailto:mohibimam@gmail.com)
+
+<p>
+  <img src="assets/amsterdam.webp" width="32%" alt="Golden towers and reflections on an Amsterdam canal at dusk">
+  <img src="assets/milan.webp" width="32%" alt="Mohib in front of the sunlit Duomo in Milan">
+  <img src="assets/pasta.webp" width="32%" alt="Pasta in tomato sauce with basil on a scalloped plate">
 </p>
 
-```console
-$ whoami
-mohib zaidi
-AI Engineer Extern @ Pfizer
-prev: SWE @ S4N Solutions · SWE @ UAlberta
-software engineering co-op @ university of alberta · edmonton, ab
-```
+*Outside of tech, I like exploring new cities and finding good places to eat.*
 
-I build backend systems and AI tooling. Mostly grounded LLM pipelines, scheduling logic, and the evaluation work that tells you whether any of it actually holds up.
+## Selected projects
 
-### Projects
+### [LLM Gateway](https://github.com/syedmohibimamzaidi/llm-gateway)
 
-**[saferoute-ai](https://github.com/syedmohibimamzaidi/saferoute-ai)**<br>
-Fraud safety assistant for newcomers to Canada. Grounds every analysis in 15 fraud patterns compiled from five Canadian institutional sources, validates the model's response against a Zod schema, and returns the pattern IDs it reasoned from. Evaluated with a 39-test suite covering retrieval, validation, and prompt injection.<br>
-`react` `node` `express` `openai` `zod` · [live](https://saferoute-canada.vercel.app)
+A single API for OpenAI and Anthropic. It authenticates requests, enforces rate limits, and tracks token usage and estimated cost. It also retries transient errors and can fall back to another provider.
 
-**[ai-appointment-chatbot](https://github.com/syedmohibimamzaidi/ai-appointment-chatbot)**<br>
-Conversational booking system that parses natural-language requests, detects scheduling conflicts, and validates against business hours.<br>
-`react` `node` `express` `sqlite` `openai` · [live](https://appointmentflowai.vercel.app)
+`FastAPI` `Redis` `PostgreSQL` `Docker` · [Live demo](https://llm-gateway-private-demo.onrender.com/)
 
-**[ai-barber-matcher](https://github.com/syedmohibimamzaidi/ai-barber-matcher)**<br>
-*Atelier Match.* Guided intake scoring barbers on style, texture, and availability. Matching is deterministic and explainable; the model writes copy, not decisions.<br>
-`react` `vite` `tailwind` `node` `express` · [live](https://ateliermatch.vercel.app)
+### [SafeRoute AI](https://github.com/syedmohibimamzaidi/saferoute-ai)
 
-### Stack
+A fraud safety assistant for newcomers to Canada. It grounds its responses in 15 fraud patterns drawn from Canadian sources and validates the output against a schema. A 39-test suite covers retrieval, validation, and prompt injection.
 
-**Languages** Python · JavaScript · TypeScript<br>
-**Backend** Node.js · Express · FastAPI<br>
-**Frontend** React · Vite · Tailwind<br>
-**Data** SQL · SQLite · Zod<br>
-**Infra** Azure · Render · Vercel · Git
+`React` `Node.js` `Express` `OpenAI` `Zod` · [Live demo](https://saferoute-canada.vercel.app/)
 
-### Elsewhere
+### [AI Appointment Chatbot](https://github.com/syedmohibimamzaidi/ai-appointment-chatbot)
 
-[LinkedIn](https://linkedin.com/in/mohibz) · [mohibimam@gmail.com](mailto:mohibimam@gmail.com)
+A booking assistant that parses requests in plain English. The backend checks business hours and scheduling conflicts before confirming a booking.
+
+`React` `Node.js` `Express` `SQLite` `OpenAI` · [Live demo](https://ai-appointment-chatbot-blond.vercel.app/)
